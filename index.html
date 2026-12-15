@@ -5538,7 +5538,7 @@ function App() {
             )}
             {mode === "preview" && <button onClick={generatePDF} disabled={pdfLoading} className="wg-pill" style={{ opacity: pdfLoading ? 0.6 : 1 }}>{pdfLoading ? "⏳ PDF…" : "⬇ PDF"}</button>}
             {ref && (
-              <a href={"https://b-hers.github.io/Rapport-de-chantier-SAV-Maintenance/?ref=" + encodeURIComponent(ref)}
+              <a href={"https://we-green.github.io/Rapport-de-chantier/?ref=" + encodeURIComponent(ref)}
                 target="_blank" rel="noopener noreferrer" title={"Ouvrir le rapport de suivi " + ref}
                 className="wg-pill" style={{ background: GREEN, borderColor: GREEN, color: WHITE }}>
                 ✅ <span className="wg-hide-m">Rapport de suivi</span><span className="wg-show-m">Suivi</span>
